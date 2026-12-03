@@ -1,0 +1,21 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.demo-user.json
+**/config/local.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+.aws/
+
+# Local IDE and machine settings
+.idea/
+.DS_Store
+
+# Generated artifacts; publish the prepared web folder as a separate repository
+/publish-web/

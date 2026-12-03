@@ -1,0 +1,20 @@
+{
+  "name": "Свежо — мои продукты",
+  "short_name": "Свежо",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#D4EEE3",
+  "theme_color": "#196F5B",
+  "description": "Продукты, зоны хранения и сроки годности",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/leaf.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "ru"
+}
