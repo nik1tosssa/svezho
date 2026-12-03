@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     supabase_secret_key: SecretStr = SecretStr("")
     inventory_timezone: str = "Europe/Minsk"
     expiring_days: int = Field(default=3, ge=0, le=365)
-    cors_origins: list[str] = ["http://localhost:3000"]
+    cors_origins: list[str] = ["http://localhost:3000", "https://nik1tosssa.github.io"]
 
 
 @lru_cache

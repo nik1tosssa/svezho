@@ -131,3 +131,16 @@ IP для телефона. Телефон и компьютер должны б
 Wi-Fi сети, а порт 8000 доступен через firewall. Текущий debug APK разрешает HTTP.
 HTTPS-страница PWA может блокировать HTTP-подключение к локальному адресу как
 mixed content; для публичной веб-версии нужен HTTPS-бэкенд.
+
+## GitHub Pages
+
+Адрес PWA: https://nik1tosssa.github.io/svezho/.
+Workflow `.github/workflows/deploy-web.yml` проверяет и собирает front/ при push
+в main и публикует только build/web. В Settings → Pages источником должен быть
+GitHub Actions. Публичные настройки сборки — config/pages.json; этот файл содержит
+только URL Supabase и publishable/anon key, секретов сервера в нем нет.
+Base href формируется из имени репозитория (`/svezho/`).
+
+Бэкенд остается локальным: запустите back/run.py и подключитесь в PWA через
+«Прямое подключение». Разрешите локальную сеть в поддерживаемом браузере.
+Адрес GitHub Pages разрешен в CORS; после изменения back/.env перезапустите API.
